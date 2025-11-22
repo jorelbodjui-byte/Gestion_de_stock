@@ -1,4 +1,4 @@
-
+Application de gestion de stock imtelligente
 
 
 � 1.	TABLE	:	Cycle
